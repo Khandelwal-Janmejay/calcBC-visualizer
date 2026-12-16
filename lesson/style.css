@@ -1,0 +1,42 @@
+/* Style sheet for CalcBC Visualizer */
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+
+h2 {
+    color: #555;
+}
+
+p {
+    color: #666;
+}
+/* Canvas Styles */
+canvas {
+    border: 1px solid #ccc;
+    background-color: #fff;
+    display: block;
+    margin: 20px 0;
+}
+/* Slider Styles */
+input[type="range"] {
+    width: 100%;
+    margin: 10px 0;
+}
+/* Label Styles */
+label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+/* Value Display Styles */
+#limitValue {
+    font-weight: bold;
+    color: #000;
+}
+/* Additional Styles for Future Sections */

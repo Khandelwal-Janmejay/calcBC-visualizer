@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>CalcBC Visualizer</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>Let's Start with limits!</h2>
+    <p>In this section, we'll explore the concept of limits in calculus.</p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>As you adjust the slider, you'll see how the Y value Changes.</p>
+        <p> Notice how the function approaches a specific value as x gets closer to the 2.</p>
+    </div>
+    <div>
+        <input type="range" id="limitSlider" min="-4" max="8" step="0.01" value="2">
+        <label for="limitSlider">X value</label>
+        <span id="limitValue">0</span>
+        <hr>
+        <label for="yValue">Y Value</label>
+        <span id="yValue">0</span>
+    </div>
+    <div>
+        <p>Notice the hole in the graph at x = 0.</p>
+        <p>This is because the function is undefined at that point.</p>
+        <p>Also notice how the value of the function approaches y = -7 as x approaches 0</p>
+        <p>We can write it as <span style="font-family: 'Courier New', monospace;">lim</span><sub>x→0</sub> f(x) = -7</p>
+    </div>
+    <link rel="stylesheet" href="style.css">
+    <script src="1.1.js"></script>
+
+</body>
+</html>
