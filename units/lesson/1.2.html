@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>Limits at a hole</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>What about limits when the function is undefined?</h2>
+    <p>In this section, we'll look at what happens to the limit of a function when it's undefined at a particular point.</p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>Move the slider closer to the hole at x = 0, and notice the Y values as x approaches the hole.</p>
+        <p>Notice how the function approaches a specific value as x gets closer to the 0.</p>
+    </div>
+    <div>
+        <input type="range" id="limitSlider" min="-10" max="10" step="0.01" value="2">
+        <label for="limitSlider">X value</label>
+        <span id="limitValue">0</span>
+        <hr>
+        <label for="yValue">Y Value</label>
+        <span id="yValue">0</span>
+    </div>
+    <div>
+        <p>Recall that the definition of a limit is, What value does f(x) approach as x approaches 0?</p>
+        <p>Even though f(0) is undefined, the limit as x approaches 0 exists and equals 1.</p>
+        <p>We can write it as <span style="font-family: 'Courier New', monospace;">lim</span><sub>x→0</sub> f(x) = 1</p>
+    </div>
+    <a href = "../unit1.html">
+        <input type="button" value = "Finish Lesson">
+    </a>
+    <link rel="stylesheet" href="style.css">
+    <script src="1.2.js"></script>
+
+</body>
+</html>

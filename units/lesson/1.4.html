@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>Limits at vertical asymptotes and infinity</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>What happens at vertical asymptotes and infinity?</h2>
+    <p>In this section we will look at taking limits when the function approaches a vertical asymptote or infinity.</p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>Move the slider closer to the vertical asymptote at x = 0, and notice how the Y value changes from the left and right.</p>
+        <p>Then the slider to the extreme left and right and notice what value does the function approach.</p>
+    </div>
+    <div>
+        <input type="range" id="limitSlider" min="-10" max="10" step="0.01" value="2">
+        <label for="limitSlider">X value</label>
+        <span id="limitValue">0</span>
+        <hr>
+        <label for="yValue">Y Value</label>
+        <span id="yValue">0</span>
+    </div>
+    <div>
+        <p>As x approaches 0 from the left, the function approaches positive infinity.</p>
+        <p>As x approaches 0 from the right, the function approaches negative infinity.</p>
+        <p>But we can't say the limit is infinity, instead we say the limit does not exist, because infinity is not a number.</p>
+        <hr>
+        <p>But as x approaches ∞ or -∞, we can see the y value is approaching 0</p>
+        <p>Hence, we can write : <span style="font-family: 'Courier New', monospace;">lim</span><sub>x→∞</sub> f(x) = 0</p>
+    </div>
+    <a href = "../unit1.html">
+        <input type="button" value = "Finish Lesson">
+    </a>
+    <link rel="stylesheet" href="style.css">
+    <script src="1.4.js"></script>
+
+</body>
+</html>

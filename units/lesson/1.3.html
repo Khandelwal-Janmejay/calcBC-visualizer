@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>One Sided limits</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>What if the limit is different for each direction?</h2>
+    <p>In this section we will look at taking limits, when the limit on the left and right don't match.</p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>Move the slider closer to the jump at x = 0, and notice how the Y value changes from the left and right.</p>
+        <p>Notice that the limit from the left is different from the limit from the right.</p>
+    </div>
+    <div>
+        <input type="range" id="limitSlider" min="-10" max="10" step="0.01" value="2">
+        <label for="limitSlider">X value</label>
+        <span id="limitValue">0</span>
+        <hr>
+        <label for="yValue">Y Value</label>
+        <span id="yValue">0</span>
+    </div>
+    <div>
+        <p>Since the limit from the left and the limit from the right are different, the overall limit does not exist.</p>
+        <p>But we can still take the limit, we just have to define which side the limit is approaching from.</p>
+        <p>Taking the limit as x approaches 0 from the left we can write : <span style="font-family: 'Courier New', monospace;">lim</span><sub>x→0<sup>-</sup></sub> f(x) = 1</p>
+        <p>Taking the limit as x approaches 0 from the right we can write : <span style="font-family: 'Courier New', monospace;">lim</span><sub>x→0<sup>+</sup></sub> f(x) = -1</p>
+    </div>
+    <a href = "../unit1.html">
+        <input type="button" value = "Finish Lesson">
+    </a>
+    <link rel="stylesheet" href="style.css">
+    <script src="1.3.js"></script>
+
+</body>
+</html>
