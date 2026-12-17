@@ -120,7 +120,7 @@ function drawFunction() {
     }
 }
 function mathematicalFunction(x) {
-    return ((0.5 * Math.pow(x, 2) - 2 * x - 7) * (x))/(x);
+    return ((0.5 * Math.pow(x, 2) - 2 * x - 7));
 }
 
 drawGraphPaper();
