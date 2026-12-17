@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>Continuity and IVT</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>What can we tell about a value existing in a function?</h2>
+    <p>In this section we will look at continuity, and how that gives us the intermediate value Theorem </p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>Look at all the y values in the graph, for the domain [-10, 10].</p>
+        <p>Notice that the function is continuous on this domain.</p>
+    </div>
+    <div>
+        <input type="range" id="limitSlider" min="-10" max="10" step="0.01" value="2">
+        <label for="limitSlider">X value</label>
+        <span id="limitValue">0</span>
+        <hr>
+        <label for="yValue">Y Value</label>
+        <span id="yValue">0</span>
+    </div>
+    <div>
+        <p>The function is continuous on the interval [-10, 10].</p>
+        <p>Since the function is continuous, we can apply the Intermediate Value Theorem.</p>
+        <p>Since the range of hte function is [-5, 5] we can say, there is a point c in the interval (-10, 10) such that f(c) = a.</p>
+        <p>And a can be any value between [-10, 10]</p>
+    </div>
+    <a href = "../unit1.html">
+        <input type="button" value = "Finish Lesson">
+    </a>
+    <link rel="stylesheet" href="style.css">
+    <script src="1.5.js"></script>
+
+</body>
+</html>
