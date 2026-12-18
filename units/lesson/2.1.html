@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>Average vs. Instantaneous Rate of Change</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>Let's look at the difference between average and instantaneous rate of change</h2>
+    <p>The average rate of change is the slope of the secant line between two points on a curve. The instantaneous rate of change is the slope of the tangent line at a single point on the curve.</p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>Adjust the slider to see how the secant line changes as it approaches the tangent line.</p>
+        <p> The secant line represents the average rate of change, while the tangent line represents the instantaneous rate of change.</p>
+    </div>
+    <div>
+        <input type="range" id="x1Point" min="-10" max="10" step="0.01" value="2">
+        <label for="x1Point">Point 1</label>
+        <span id="x1Value">0</span>
+        <input type="range" id="x2Point" min="-10" max="10" step="0.01" value="2">
+        <label for="x2Point">Point 2</label>
+        <span id="x2Value">0</span>
+        <hr>
+        <label for="averageRate">Average Rate of change</label>
+        <span id="averageRate">0</span>
+        <label for ="instantaneousRate">Instantaneous Rate of change</label>
+        <span id="instantaneousRate">0</span>
+    </div>
+    <div>
+        <p>Notice how when you bring Point 2 closer to point 1, the slope of the secant line approaches the slope of the tangent line.</p>
+        <p>And we define a derivative to be the slope of the tangent line</p>
+        <p>That means, as point 2 approaches point 1, the slope of second line approaches the derivative</p>
+        <p>
+          We can write that as
+          <math>
+            <munder>
+              <mo>lim</mo>
+              <mrow><mi>&Delta;x</mi><mo>&rarr;</mo><mn>0</mn></mrow>
+            </munder>
+            <mfrac>
+              <mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>&Delta;x</mi><mo>)</mo><mo>-</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow>
+              <mrow><mi>&Delta;x</mi></mrow>
+            </mfrac>
+              = m
+          </math>
+        </p>
+    </div>
+    <a href = "../unit2.html">
+        <input type="button" value = "Finish Lesson">
+    </a>
+    <link rel="stylesheet" href="style.css">
+    <script src="2.1.js"></script>
+
+</body>
+</html>

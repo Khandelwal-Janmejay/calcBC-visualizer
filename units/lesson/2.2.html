@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CalcBC Visualizer</title>
+</head>
+<body>
+    <h1>The Derivative as a Function</h1>
+    <p>Welcome to the CalcBC Visualizer!</p>
+
+    <h2>Lets look at the derivative as a function</h2>
+    <p>The derivative of a function at a point is the slope of the tangent line at that point. This means that the derivative is itself a function that gives the slope of the tangent line at any point on the original function.</p>
+    <div>
+        <p>Quick Visualization:</p>
+        <canvas id="limitCanvas" width="400" height="400"></canvas>
+        <p>Adjust the slider and see how the slop of the tangent line matches the value of the derivative function</p>
+    </div>
+    <div>
+        <input type="range" id="x1Point" min="-10" max="10" step="0.01" value="2">
+        <label for="x1Point">Point 1</label>
+        <span id="x1Value">0</span>
+        <hr>
+        <label for="derivative">Slope : </label>
+        <span id="derivative">0</span>
+        <label for="yVal">Y Value</label>
+        <span id="yVal">0</span>
+    </div>
+    <div>
+        <p>Notice the relationship between the tangent line and the derivative function.</p>
+        <p>The slope of the tangent line equals the value of the derivative function at that point.</p>
+        <p>This shows that the derivative function gives the instantaneous rate of change of the original function at any point.</p>
+    </div>
+    <a href = "../unit2.html">
+        <input type="button" value = "Finish Lesson">
+    </a>
+    <link rel="stylesheet" href="style.css">
+    <script src="2.2.js"></script>
+
+</body>
+</html>
